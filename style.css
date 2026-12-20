@@ -1,0 +1,233 @@
+.header {
+  background: #102b46;
+  color: white;
+  padding: 15px 4%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.logo h2 {
+  font-family: Georgia, serif;
+  font-size: 25px;
+  font-weight: bold;
+  padding: 0;
+}
+
+.logo p {
+  font-style: italic;
+  margin-top: 5px;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.navbar a:hover,
+.navbar a.active {
+  color: #f4bd55;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f8f4eb;
+  color: #172b43;
+}
+
+.header {
+  background: #102b46;
+  color: white;
+  padding: 20px 4%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.logo h2 {
+  font-family: Georgia, serif;
+  font-size: 22px;
+}
+
+.logo p {
+  font-style: italic;
+  margin-top: 5px;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.navbar a:hover,
+.navbar a.active {
+  color: #f4bd55;
+}
+
+.hero {
+  min-height: 430px;
+  background:
+    linear-gradient(90deg, rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.15)),
+    url("../images/ulos-utama.jpg");
+
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  align-items: center;
+  padding: 50px 7%;
+  color: white;
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.hero h1 {
+  font-family: Georgia, serif;
+  font-size: 45px;
+}
+
+.hero h2 {
+  font-family: Georgia, serif;
+  font-size: 52px;
+  color: #f4bd55;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 18px;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.tombol {
+  display: inline-block;
+  background: #f4bd55;
+  color: #102b46;
+  padding: 13px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.pengenalan {
+  display: grid;
+  grid-template-columns: 40% 60%;
+  align-items: center;
+  gap: 35px;
+  padding: 65px 6%;
+}
+
+.gambar-pengenalan img {
+  width: 100%;
+  height: 330px;
+  object-fit: cover;
+  border: 9px solid white;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px #00000025;
+}
+
+.isi-pengenalan h2 {
+  text-align: center;
+  font-family: Georgia, serif;
+  font-size: 38px;
+  margin-bottom: 22px;
+}
+
+.isi-pengenalan > p {
+  font-size: 17px;
+  line-height: 1.8;
+  color: #333;
+}
+
+.informasi {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin: 30px 0;
+  text-align: center;
+}
+
+.informasi div {
+  padding: 15px 8px;
+  border-right: 1px solid #aaa;
+}
+
+.informasi h3 {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.informasi p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.tombol-pengenalan {
+  display: block;
+  width: fit-content;
+  margin: auto;
+  background: #102b46;
+  color: white;
+  padding: 13px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+  }
+
+  .navbar {
+    justify-content: center;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  .hero h2 {
+    font-size: 36px;
+  }
+
+  .pengenalan {
+    grid-template-columns: 1fr;
+  }
+
+  .informasi {
+    grid-template-columns: 1fr;
+  }
+
+  .informasi div {
+    border-right: none;
+    border-bottom: 1px solid #ddd;
+  }
+}
